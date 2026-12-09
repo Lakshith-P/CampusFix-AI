@@ -1,5 +1,13 @@
 # CampusFix AI
 
+### Start the Backend
+uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+
+### start the frontend : 
+npm run dev
+
+
+
 ### A Multimodal, Multi-Model Intelligent Campus Complaint Detection, Verification and Resolution System
 
 <p align="center">
@@ -335,7 +343,7 @@ Add any additional environment variables required by your current backend config
 
 **Security note:** Never upload `.env` files, API keys, passwords or authentication secrets to GitHub. Keep provider credentials on the backend.
 
-### 4. Start the Backend
+
 
 Run:
 
@@ -539,3 +547,5 @@ This project is developed for academic and educational purposes. Add an appropri
   <br />
   Smarter Campus. Faster Resolution. Better Experience.
 </p>
+#   C a m p u s I Q - A I  
+ 
